@@ -92,34 +92,3 @@ For a bug report, add your phone model, the versions of Android, Nova and the Go
 ```sh
 adb logcat -d -s NovaFeed
 ```
-
-## Building it yourself
-
-You need JDK 17 or newer and the Android SDK (API 37).
-
-1. Create a signing key:
-
-   ```sh
-   keytool -genkeypair -keystore keystore/release.jks -alias companion -keyalg RSA -keysize 4096 -validity 10000
-   ```
-
-   Create the `keystore` folder first.
-
-2. Create `keystore.properties` in the project folder:
-
-   ```properties
-   storeFile=keystore/release.jks
-   storePassword=your-password
-   keyAlias=companion
-   keyPassword=your-password
-   ```
-
-3. Build the APK:
-
-   ```sh
-   ./gradlew assembleRelease
-   ```
-
-   You'll find it in `app/build/outputs/apk/release/`.
-
-Never upload `keystore/` or `keystore.properties`. Git already ignores both.
