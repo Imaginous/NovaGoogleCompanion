@@ -4,6 +4,8 @@ An unofficial replacement for Nova Launcher's **Nova Google Companion**. It brin
 
 Swipe right on the first home screen and the feed slides in with your finger. Swipe left on the feed, or go back, to close it.
 
+**Download:** get the APK from the [latest release](../../releases/latest).
+
 > This project is not made or supported by Nova Launcher, Google or Shizuku. All names belong to their owners.
 
 ## Why this app exists
@@ -53,7 +55,7 @@ The [official Shizuku guide](https://shizuku.rikka.app/guide/setup/) has more de
 ### Step 2: Install the companion
 
 1. Uninstall the original Nova Google Companion if you have it. Both apps use the same package name but a different signature, so Android won't install one over the other.
-2. Download the APK from the [Releases](../../releases) page.
+2. Download the APK from the [latest release](../../releases/latest).
 3. Open the file and install it. Android may ask you to allow installing apps from your browser or file manager.
 
 ### Step 3: Set it up
@@ -64,6 +66,18 @@ The [official Shizuku guide](https://shizuku.rikka.app/guide/setup/) has more de
 4. If the feed doesn't open and the status says **Feed screen: blocked by Android**, tap **Allow the feed screen**. See [Security](#security) for what this does.
 5. Open Nova Settings, search for **Google Discover** and turn it on.
 6. Go to your first home screen and swipe right.
+
+## Settings
+
+Open **Nova Feed Companion** from your app list. Under **Animation**:
+
+| Setting | What it does | Default |
+|---|---|---|
+| **Fade the feed in and out** | The feed is see-through at the edge of the screen and becomes solid once it covers half the screen, both when it comes in and when it goes out. This hides the short dark moment while Google draws the feed. Turned off, the feed is solid all the way. | On |
+| **Slide: Follow finger** | The feed moves with your finger. Let go past 40 % of the screen (or flick) and it opens, otherwise it slides back. Closing works the same way. | Selected |
+| **Slide: Fly in** | The feed follows your finger only for the first few percent. After that it slides in by itself. A short swipe left on the feed slides it out by itself. | |
+
+Changes apply from the next swipe.
 
 ## Security
 
@@ -77,6 +91,7 @@ The [official Shizuku guide](https://shizuku.rikka.app/guide/setup/) has more de
 
 - The feed follows the phone's light or dark mode. The companion can't set this separately.
 - Following your finger only works in portrait.
+- The feed stays loaded in the background after you close it, so it comes back where you left it. Going back with the Back button closes it completely, and the next time it starts at the top.
 
 ## Troubleshooting
 
